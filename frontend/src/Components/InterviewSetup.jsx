@@ -25,7 +25,7 @@ export default function InterviewSetup() {
 
             console.log("Button Clicked");
 
-            const response = await axios.post("http://localhost:8080/api/users/interview", {
+            const response = await axios.post(import.meta.env.VITE_API_URL + "/api/users/interview", {
                 jobRole,
                 experirnceLevel: experience,
                 difficultyLevel: difficulty,

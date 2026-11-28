@@ -17,7 +17,7 @@ export default function OTPSender({ email, setEmail, setVerify, handleRegister, 
     const handleSendOtp = async () => {
         try {
 
-            const response = await axios.post("http://localhost:8080/api/users/forgotPassword/send-otp", {
+            const response = await axios.post(import.meta.env.VITE_API_URL + "/api/users/forgotPassword/send-otp", {
                 email,
             });
 
@@ -34,7 +34,7 @@ export default function OTPSender({ email, setEmail, setVerify, handleRegister, 
     const handleVerifyOtp = async () => {
         try {
 
-            const response = await axios.post("http://localhost:8080/api/users/forgotPassword/verify-otp", {
+            const response = await axios.post(import.meta.env.VITE_API_URL + "/api/users/forgotPassword/verify-otp", {
                 email,
                 otp: OTPValue
             });

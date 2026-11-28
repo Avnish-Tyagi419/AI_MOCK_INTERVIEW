@@ -14,7 +14,7 @@ export default function ViewReport() {
     useEffect(() => {
         const getData = async () => {
             try {
-                const res = await axios.get(`http://localhost:8080/api/users/viewReport/${interviewId}`);
+                const res = await axios.get(import.meta.env.VITE_API_URL + `/api/users/viewReport/${interviewId}`);
                 setData(res.data);
                 setLoading(false);
 

@@ -42,7 +42,7 @@ export default function ResumeAnalysis({ report, setReport }) {
 
             const token = window.localStorage.getItem("token");
 
-            const response = await axios.post("http://localhost:8080/api/users/resume/upload", formData,
+            const response = await axios.post(import.meta.env.VITE_API_URL + "/api/users/resume/upload", formData,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`

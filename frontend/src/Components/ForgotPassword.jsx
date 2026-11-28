@@ -29,7 +29,7 @@ export default function ForgotPassword() {
     const handleChangePassword = async () => {
         try {
 
-            const response = await axios.post("http://localhost:8080/api/users/forgotPassword/change-password", {
+            const response = await axios.post(import.meta.env.VITE_API_URL + "/api/users/forgotPassword/change-password", {
                 email,
                 password
             });

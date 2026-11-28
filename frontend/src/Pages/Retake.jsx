@@ -15,7 +15,7 @@ export default function Retake() {
 
             try {
 
-                const response = await axios.get(`http://localhost:8080/api/users/retake/${interviewId}`, {
+                const response = await axios.get(import.meta.env.VITE_API_URL + `/api/users/retake/${interviewId}`, {
                     headers: {
                         Authorization: `Bearer ${localStorage.getItem("token")} `
                     }

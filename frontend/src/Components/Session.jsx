@@ -219,7 +219,7 @@ export default function Session({ id, questions, idx, setIsFeedback, setAiFeedba
                 formData.append("answerVideo", blobRef.current, "answer.webm");
             }
 
-            const response = await axios.post(`http://localhost:8080/api/users/interview/analyseQuestion/${id}?q=${actualLength - questions.length + 1 || idx + 1}`, formData, {
+            const response = await axios.post(import.meta.env.VITE_API_URL + `/api/users/interview/analyseQuestion/${id}?q=${actualLength - questions.length + 1 || idx + 1}`, formData, {
                 headers: {
                     Authorization: `Bearer ${window.localStorage.getItem("token")}`
                 }
@@ -635,7 +635,7 @@ export default function Session({ id, questions, idx, setIsFeedback, setAiFeedba
 
 
 //             const response = await axios.post(
-//                 "http://localhost:8080/api/users/interview/analyseQuestion",
+//                 import.meta.env.VITE_API_URL+"/api/users/interview/analyseQuestion",
 //                 {
 //                     answer,
 //                     question: questions[idx]

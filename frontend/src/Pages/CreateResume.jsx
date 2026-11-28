@@ -8,7 +8,7 @@ import ResumePreview from "../Components/ResumePreview";
 import style from "../Styles/CreateResume.module.css";
 import ResumeForm from "../Components/ResumeForms";
 
-const API = "http://localhost:8080/api/users/createResume";
+const API = import.meta.env.VITE_API_URL + "/api/users/createResume";
 
 const authHeader = () => ({
     headers: { Authorization: `Bearer ${localStorage.getItem("token")}` },

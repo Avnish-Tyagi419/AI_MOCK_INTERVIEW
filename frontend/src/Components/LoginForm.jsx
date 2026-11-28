@@ -26,7 +26,7 @@ export default function LoginForm() {
 
     const handleLogin = async () => {
         try {
-            const response = await axios.post("http://localhost:8080/api/users/login", {
+            const response = await axios.post(import.meta.env.VITE_API_URL + "/api/users/login", {
                 email,
                 password
             });
@@ -49,7 +49,7 @@ export default function LoginForm() {
 
     const handleGoogleSuccess = async (googleToken) => {
         try {
-            const res = await axios.post("http://localhost:8080/api/users/googleAuth", {
+            const res = await axios.post(import.meta.env.VITE_API_URL + "/api/users/googleAuth", {
                 token: googleToken.credential,
             });
 

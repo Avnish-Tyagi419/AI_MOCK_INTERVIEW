@@ -18,7 +18,7 @@ export default function Feedback({ idx, setIdx, setIsFeedback, aiFeedback, id, l
             setIsFeedback(false);
         } else {
             try {
-                const response = await axios.post(`http://localhost:8080/api/users/interview/overallFeedback/${id}`, {}, {
+                const response = await axios.post(import.meta.env.VITE_API_URL + `/api/users/interview/overallFeedback/${id}`, {}, {
                     headers: {
                         Authorization: `Bearer ${localStorage.getItem("token")}`
                     }

@@ -18,7 +18,7 @@ export default function Dashboard() {
         const getDashData = async () => {
             try {
 
-                const response = await axios.get("http://localhost:8080/api/users/getContent/getDashboardData", {
+                const response = await axios.get(import.meta.env.VITE_API_URL + "/api/users/getContent/getDashboardData", {
                     headers: {
                         Authorization: `Bearer ${localStorage.getItem("token")}`
                     }
