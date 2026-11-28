@@ -1,0 +1,50 @@
+.profile {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+.profile_info {
+    display: flex;
+    flex: 1;
+    padding: 2rem;
+}
+
+.profile_Name {
+    width: 30%;
+}
+
+.profile_nameTag {
+    height: 10rem;
+    width: 10rem;
+    display: flex;
+    justify-content: center;
+    color: white;
+    align-items: center;
+    background-color: #7c3aed;
+    border-radius: 50%;
+    font-size: 5rem;
+
+}
+
+.profile_UserInfo {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.profile_UserInfo div {
+    width: 100%;
+}
+
+.profile_UserInfo Button {
+    width: 40%;
+    border-radius: 1rem;
+    background-color: #7c3aed;
+}
+
+.profile_testField {
+    border-radius: 5rem;
+}

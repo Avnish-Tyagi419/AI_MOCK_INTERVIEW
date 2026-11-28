@@ -1,0 +1,61 @@
+.loginForm_container {
+    display: flex;
+    height: 91%;
+    width: 50%;
+    border: 2px solid grey;
+    border-radius: 1rem;
+    margin: auto;
+    padding: 1rem 2rem;
+    flex-direction: column;
+    background-color: #f2f1f1;
+}
+
+.loginForm_fields {
+    padding: 1rem 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.loginForm_loginOption {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0rem 5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.googleButton {
+    width: 100% !important;
+    display: none;
+    border-radius: 0.5rem;
+    border-color: grey;
+    color: black;
+    background-color: #d7e2f8;
+}
+
+.loginForm_loginOption span {
+    color: #5B52D4;
+    cursor: pointer;
+}
+
+.light {
+    color: #757575;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-block: auto;
+}
+
+.divider::after,
+.divider::before {
+    flex: 1;
+    content: "";
+    margin-inline: 10px;
+    border-bottom: 2px solid black;
+}

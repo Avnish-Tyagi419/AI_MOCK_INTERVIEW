@@ -1,0 +1,94 @@
+
+
+.setup_container {
+  height: 100vh;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.setup_card {
+  width: 70%;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.setup_card h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 5px;
+  margin-bottom: 25px;
+}
+
+.form_group {
+  margin-bottom: 20px;
+}
+
+.form_group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.form_group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+}
+
+.form_group select:focus {
+  border-color: #7c3aed;
+}
+
+.difficulty_buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.difficulty_buttons button {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.active {
+  border: 3px solid #7c3aed;
+  background-color: #7c3aed !important;
+  color: #f5f3ff;
+}
+
+.start_btn {
+  width: 100%;
+  border: none !important;
+  border-radius: 10px !important;
+  background-color: #7c3aed !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.start_btn:hover {
+  background: #6d28d9;
+}

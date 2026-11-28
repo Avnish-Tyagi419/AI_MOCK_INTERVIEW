@@ -1,0 +1,117 @@
+.overallFeedback_container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    height: 100vh;
+    flex: 1;
+}
+
+.summaryCard {
+    display: flex;
+    gap: 1rem;
+}
+
+.scoreSection {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 0.5rem;
+    border: 3px solid rgb(195, 193, 193);
+    width: 30%;
+    height: 13rem;
+}
+
+.scoreCircle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    height: 8rem;
+    width: 8rem;
+    font-weight: 800;
+    border-radius: 50%;
+    border: 5px solid #7f7ff7;
+}
+
+.skillsList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 0.5rem;
+    border: 3px solid rgb(195, 193, 193);
+    overflow-y: auto;
+    padding: 1rem;
+    width: 70%;
+    height: 13rem
+}
+
+.skillsList div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-radius: 0.5rem;
+    background-color: rgba(186, 249, 163, 0.5);
+    padding-inline: 2rem;
+    padding-block: 0.75rem;
+}
+
+.improveCard {
+    display: flex;
+    flex-direction: column;
+    border-radius: 0.5rem;
+    border: 3px solid rgb(195, 193, 193);
+    padding: 1rem;
+    gap: 1rem;
+    overflow-y: auto;
+}
+
+.improveCard p {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.improveCard ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    list-style: none;
+    line-height: 1.75rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.improveItem {
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: rgb(255, 219, 219);
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+}
+
+.improveCard::-webkit-scrollbar,
+.skillsList::-webkit-scrollbar,
+.report_suggestion::-webkit-scrollbar {
+    width: 0.75rem;
+}
+
+.improveCard::-webkit-scrollbar-thumb,
+.skillsList::-webkit-scrollbar-thumb,
+.report_suggestion::-webkit-scrollbar-thumb {
+    background-color: #a6a6d8;
+    border-radius: 0.5rem;
+}
+
+.actions button {
+    color: #6e6efa;
+    border-width: 3px;
+    border-color: #5b5be1;
+    border-radius: 1rem;
+    background-color: #e5e5f7;
+}

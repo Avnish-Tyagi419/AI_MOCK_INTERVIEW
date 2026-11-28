@@ -1,0 +1,71 @@
+.AnswerAnalysis_weakness {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+.AnswerAnalysis_strength {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+.AnswerAnalysis_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+
+.green_dot,
+.red_dot {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.green_dot {
+    background: #d4f8dc;
+    color: #16a34a;
+}
+
+.red_dot {
+    background: #ffe0e0;
+    color: #dc2626;
+}
+
+.AnswerAnalysis_para {
+    margin: 0;
+    padding: 0;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.AnswerAnalysis_BetterAnswer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.AnswerAnalysis_score {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 4rem;
+    width: 7rem;
+    padding: 1rem;
+    background-color: #d4eff8;
+    color: #1672a3;
+    font-weight: 600;
+    border-radius: 0.5rem;
+}

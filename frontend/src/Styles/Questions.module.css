@@ -1,0 +1,32 @@
+.Questions_que {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.Questions_VideoAns {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 50rem;
+    width: 30rem;
+}
+
+.Questions_VideoAns video {
+    height: 100%;
+    width: 100%;
+    border-radius: 2rem;
+}
+
+.Questions_TextAns {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 50rem;
+    /* width: rem; */
+}
+
+
+.Questions_para {
+    font-size: 1.2rem;
+    color: blue;
+}

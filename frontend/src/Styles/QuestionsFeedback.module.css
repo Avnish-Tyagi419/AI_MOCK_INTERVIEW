@@ -1,0 +1,27 @@
+.QuestionFeedback_container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    overflow-y: auto;
+    padding-inline: 1rem;
+
+}
+
+
+.QuestionFeedback_container::-webkit-scrollbar {
+    width: 1rem;
+}
+
+.QuestionFeedback_container::-webkit-scrollbar-thumb {
+    background-color: #b3b3b3;
+    border-radius: 2rem;
+}
+
+.QuestionFeedback_button {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.btn {
+    background-color: rgb(162, 0, 255);
+}

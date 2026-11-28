@@ -1,0 +1,89 @@
+.feedback_container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: auto;
+    flex: 1;
+    height: 100%;
+    padding: 1rem;
+}
+
+.feedback_content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 90%;
+    width: 80%;
+    border-radius: 0.75rem;
+    border: 3px solid grey;
+    margin-inline: auto;
+    padding: 1rem;
+    overflow-y: scroll;
+}
+
+.feedback_content p {
+    font-weight: 600;
+    font-size: 1.5rem;
+
+}
+
+.list_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+.green_dot,
+.red_dot {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.green_dot {
+    background: #d4f8dc;
+    color: #16a34a;
+}
+
+.red_dot {
+    background: #ffe0e0;
+    color: #dc2626;
+}
+
+.feedback_answer div {
+    margin-top: .5rem;
+    line-height: 1.8;
+    background: #e3e2e2;
+    padding: 1rem;
+    border-radius: 10px;
+    white-space: pre-wrap;
+}
+
+.feedback_button {
+    display: flex;
+    justify-content: right;
+}
+
+.feedback_button button {
+    display: flex;
+    justify-content: right;
+    background-color: #9623fc;
+    margin: auto;
+}
+
+.feedback_content::-webkit-scrollbar {
+    width: 1rem;
+}
+
+.feedback_content::-webkit-scrollbar-thumb {
+    background-color: #b3b3b3;
+    border-radius: 2rem;
+}

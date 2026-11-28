@@ -1,0 +1,151 @@
+.session_container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex: 1;
+    height: 100vh;
+    padding: 1rem;
+}
+
+.session_info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.session_info p {
+    font-weight: 600;
+}
+
+.session_info button {
+    border: 2px solid red;
+    color: red;
+    background-color: rgb(252, 224, 224);
+}
+
+.session_question {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    height: 10rem;
+    border: 3px solid rgb(195, 193, 193);
+    border-radius: 1rem;
+    margin-inline: auto;
+    padding: 1rem;
+    background-color: rgb(251, 216, 151);
+}
+
+.session_question span {
+    font-weight: 600;
+}
+
+.session_answer_file {
+    display: flex;
+    gap: 1rem;
+    width: 90%;
+    height: 18rem;
+    border: 3px solid rgb(195, 193, 193);
+    border-radius: 1rem;
+    margin-inline: auto;
+    background-color: rgb(199, 250, 250);
+}
+
+.file {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 70%;
+}
+
+.file video {
+    height: 90%;
+    width: 90%;
+    border-radius: 1rem;
+    object-fit: cover;
+    display: block;
+}
+
+.file div {
+    height: 90%;
+    width: 90%;
+
+}
+
+.file img {
+    height: 100%;
+    width: 100%;
+    border-radius: 1rem;
+    object-fit: cover;
+    display: block;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 30%;
+    height: 100%;
+}
+
+.buttons button {
+    border: 2px solid rgb(68, 95, 253);
+    background-color: #c5d8fb;
+    font-weight: bold;
+}
+
+
+.session_divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-inline: auto;
+    width: 80%;
+}
+
+.session_divider::after,
+.session_divider::before {
+    flex: 1;
+    content: "";
+    margin-inline: 10px;
+    border-bottom: 2px solid rgb(195, 193, 193);
+}
+
+.session_answer_textfield {
+    display: flex;
+    width: 90%;
+    margin-inline: auto;
+    height: 18rem;
+}
+
+.session_textarea {
+    max-width: 100%;
+    min-width: 100%;
+    min-height: 100%;
+    max-height: 100%;
+    margin-inline: auto;
+    border: 3px solid rgb(195, 193, 193);
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: 1.2rem;
+}
+
+.session_textarea:focus {
+    outline: none;
+}
+
+.session_action {
+    display: flex;
+    width: 90%;
+    gap: 2rem;
+    justify-content: center;
+    margin-inline: auto;
+}
+
+.session_action button {
+    background-color: #9623fc;
+}

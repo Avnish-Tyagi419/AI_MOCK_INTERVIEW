@@ -1,0 +1,61 @@
+/* 
+.userInfo {
+    height: 40%;
+
+}
+ */
+
+.greet {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.greet div span {
+    font-weight: 800;
+    font-size: xx-large;
+}
+
+.greet div {
+    display: flex;
+    flex-direction: column;
+}
+
+.greet div p {
+    margin: 0;
+    margin-left: 0.5rem;
+}
+
+.greet div button {
+    background-color: #9623fc;
+    height: 3rem;
+    width: 15rem;
+    border-radius: 1rem;
+}
+
+.info {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.info div {
+    height: 5rem;
+    width: 25rem;
+    border: 2px solid #d7e2f8;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+}
+
+.info div span {
+    margin-left: 2rem;
+}
+
+.info div span p {
+    padding: 0;
+    font-size: large;
+}
